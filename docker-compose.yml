@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3001:3001"
+    volumes:
+      - flowchart-data:/app/server/data
+    environment:
+      - PORT=3001
+    restart: unless-stopped
+
+volumes:
+  flowchart-data:
